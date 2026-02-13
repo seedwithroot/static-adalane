@@ -1,0 +1,113 @@
+---
+interface Props {
+	title: string;
+	description?: string;
+}
+
+const { title, description = "Modern solutions for modern problems" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content={description} />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&display=swap" rel="stylesheet">
+		<title>{title}</title>
+	</head>
+	<body>
+		<slot />
+	</body>
+</html>
+
+<style is:global>
+	:root {
+		--accent: #ff6b35;
+		--accent-dark: #e85a2a;
+		--bg: #0a0a0a;
+		--bg-secondary: #1a1a1a;
+		--font-display: "Clash Display", system-ui, sans-serif;
+		--text: #ffffff;
+		--text-muted: #a0a0a0;
+		--border: #2a2a2a;
+	}
+
+	* {
+		box-sizing: border-box;
+		margin: 0;
+		padding: 0;
+	}
+
+	html {var(--font-display)
+		font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+		background: var(--bg);
+		color: var(--text);
+		line-height: 1.6;
+	}
+
+	body {
+		margin: 0;
+		padding: 0;
+		min-height: 100vh;
+	}
+
+	h1, h2, h3, h4, h5, h6 {
+		font-family: var(--font-display);
+		font-weight: 700;
+		line-height: 1.2;
+		letter-spacing: -0.02em;
+	}
+
+	a {
+		color: var(--primary);
+		text-decoration: none;
+		transition: color 0.2s ease;
+	}
+
+	a:hover {
+		color: var(--primary-light);
+	}
+
+	button, .button {
+		background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+		color: white;
+		border: none;
+		padding: 0.75rem 1.5rem;
+		font-size: 1rem;
+		font-weight: 600;
+		border-radius: 0.5rem;
+		cursor: pointer;
+		transition: transform 0.2s ease, box-shadow 0.2s ease;
+		display: inline-block;
+	}
+
+	button:hover, .button:hover {
+		transform: translateY(-2px);
+		box-shadow: 0 8px 20px rgba(43, 126, 200, 0.3);
+	}
+
+	.container {
+		max-width: 1200px;
+		margin: 0 auto;
+		padding: 0 2rem;
+	}
+
+	section {
+		padding: 4rem 0;
+	}
+
+	@media (max-width: 768px) {
+		section {
+			padding: 2rem 0;
+		}
+		
+		.container {
+			padding: 0 1rem;
+		}
+	}
+</style>

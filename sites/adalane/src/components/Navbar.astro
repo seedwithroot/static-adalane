@@ -1,0 +1,81 @@
+---
+---
+
+<nav class="navbar">
+	<div class="container">
+		<div class="nav-content">
+			<a href="/" class="logo">
+				<img src="https://res.cloudinary.com/adalane/image/upload/v1668812278/AdalaneMediaGroup/logo_drop_shadow.png" alt="Adalane" />
+			</a>
+			<div class="nav-links">
+				<a href="/">Home</a>
+				<a href="/agents">AI Agents</a>
+				<a href="/seo">SEO</a>
+				<a href="#features">Features</a>
+				<a href="#testimonials">Testimonials</a>
+				<a href="#contact">Contact</a>
+			</div>
+			<button class="button">Get Started</button>
+		</div>
+	</div>
+</nav>
+
+<style>
+	.navbar {
+		position: sticky;
+		top: 0;
+		background: rgba(10, 10, 10, 0.8);
+		backdrop-filter: blur(10px);
+		border-bottom: 1px solid var(--border);
+		padding: 1rem 0;
+		z-index: 1000;
+	}
+
+	.nav-content {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 2rem;
+	}
+
+	.logo {
+		display: flex;
+		align-items: center;
+	}
+
+	.logo img {
+		height: 40px;
+		width: auto;
+		transition: transform 0.2s ease;
+	}
+
+	.logo:hover img {
+		transform: scale(1.05);
+	}
+
+	.nav-links {
+		display: flex;
+		gap: 2rem;
+		align-items: center;
+	}
+
+	.nav-links a {
+		color: var(--text-muted);
+		font-weight: 500;
+		transition: color 0.2s ease;
+	}
+
+	.nav-links a:hover {
+		color: var(--primary);
+	}
+
+	@media (max-width: 768px) {
+		.nav-links {
+			display: none;
+		}
+		
+		.nav-content {
+			justify-content: space-between;
+		}
+	}
+</style>

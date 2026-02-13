@@ -1,0 +1,99 @@
+{
+  "hero": {
+    "badge": "NEW: Something exciting coming soon",
+    "headline": "BUILD BETTER.\nSHIP FASTER.",
+    "subtitle": "Modern tools and services for developers who want to focus on what matters.",
+    "ctaPrimary": "Get Started",
+    "ctaSecondary": "Learn More"
+  },
+  "services": [
+    {
+      "title": "Web Development",
+      "description": "Custom websites and web applications built to scale.",
+      "icon": "🌐"
+    },
+    {
+      "title": "Brand Strategy",
+      "description": "Complete brand identity and positioning services.",
+      "icon": "🎯"
+    },
+    {
+      "title": "Digital Marketing",
+      "description": "Data-driven campaigns that deliver results.",
+      "icon": "📊"
+    },
+    {
+      "title": "Content Creation",
+      "description": "Engaging content that resonates with your audience.",
+      "icon": "✍️"
+    },
+    {
+      "title": "SEO Optimization",
+      "description": "Get found by the right people at the right time.",
+      "icon": "🔍"
+    },
+    {
+      "title": "Consulting",
+      "description": "Strategic guidance to grow your business.",
+      "icon": "💡"
+    }
+  ],
+  "testimonials": [
+    {
+      "text": "This completely changed how we work. Shipping features 10x faster now.",
+      "author": "Sarah Chen",
+      "handle": "@sarahchen",
+      "role": "CTO at TechCorp"
+    },
+    {
+      "text": "Finally, a tool that just works. No complicated setup, no bloat.",
+      "author": "Mike Johnson",
+      "handle": "@mikej",
+      "role": "Lead Developer"
+    },
+    {
+      "text": "Best investment we made this year. The ROI was immediate.",
+      "author": "Alex Rivera",
+      "handle": "@alexr",
+      "role": "Product Manager"
+    }
+  ],
+  "cta": {
+    "headline": "Ready to Get Started?",
+    "subtitle": "Join thousands of developers already building better products.",
+    "buttonText": "Start Free Trial",
+    "linkText": "View Documentation"
+  },
+  "footer": {
+    "tagline": "Building the future, one line at a time.",
+    "columns": [
+      {
+        "title": "Product",
+        "links": [
+          {"text": "Features", "url": "#"},
+          {"text": "Pricing", "url": "#"},
+          {"text": "Documentation", "url": "#"},
+          {"text": "API", "url": "#"}
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          {"text": "About", "url": "#"},
+          {"text": "Blog", "url": "#"},
+          {"text": "Careers", "url": "#"},
+          {"text": "Contact", "url": "#"}
+        ]
+      },
+      {
+        "title": "Connect",
+        "links": [
+          {"text": "Twitter", "url": "#"},
+          {"text": "GitHub", "url": "#"},
+          {"text": "Discord", "url": "#"},
+          {"text": "LinkedIn", "url": "#"}
+        ]
+      }
+    ]
+  }
+}

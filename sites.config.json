@@ -1,0 +1,16 @@
+{
+  "sites": {
+    "adalane": {
+      "name": "adalane",
+      "domain": "adalane.com",
+      "spacesPath": "adalane",
+      "buildCommand": "npm run build",
+      "created": "2026-02-13T18:51:43.463Z"
+    }
+  },
+  "spaces": {
+    "endpoint": "nyc3.digitaloceanspaces.com",
+    "bucket": "your-bucket-name",
+    "region": "nyc3"
+  }
+}

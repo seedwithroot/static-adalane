@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+sites/*/node_modules/
+
+# Build outputs
+sites/*/dist/
+*.log
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

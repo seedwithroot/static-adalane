@@ -1,0 +1,107 @@
+---
+import content from '../content.json';
+const { hero } = content;
+---
+
+<section class="hero">
+	<div class="container">
+		<div class="badge">{hero.badge} →</div>
+		<h1 set:html={hero.headline.replace(/\n/g, '<br/>')}></h1>
+		<p class="subtitle">
+			{hero.subtitle}
+		</p>
+		<div class="cta-group">
+			<button class="button primary">{hero.ctaPrimary}</button>
+			<button class="button secondary">{hero.ctaSecondary}</button>
+		</div>
+	</div>
+</section>
+
+<style>
+	.hero {
+		padding: 8rem 0 6rem;
+		text-align: center;
+		background: linear-gradient(180deg, var(--bg) 0%, var(--bg-secondary) 100%);
+	}
+
+	.badge {
+		display: inline-block;
+		background: var(--bg-secondary);
+		border: 1px solid var(--border);
+		padding: 0.5rem 1rem;
+		border-radius: 2rem;
+		font-size: 0.875rem;
+		margin-bottom: 2rem;
+		color: var(--text-muted);
+		transition: border-color 0.2s ease;
+	}
+
+	.badge:hover {
+		border-color: var(--primary);
+	}
+
+	h1 {
+		font-size: clamp(2.5rem, 8vw, 5rem);
+		margin-bottom: 1.5rem;
+		background: linear-gradient(135deg, #ffffff 0%, #2365AC 40%, #E98798 100%);
+		-webkit-background-clip: text;
+		-webkit-text-fill-color: transparent;
+		background-clip: text;
+	}
+
+	.subtitle {
+		font-family: var(--font-display);
+		font-size: 1.5rem;
+		font-weight: 500;
+		color: var(--subhero-text);
+		max-width: 650px;
+		margin: 0 auto 3rem;
+		line-height: 1.6;
+		letter-spacing: -0.01em;
+	}
+
+	.cta-group {
+		display: flex;
+		gap: 1rem;
+		justify-content: center;
+		flex-wrap: wrap;
+	}
+
+	.button.primary {
+		background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+		color: white;
+	}
+
+	.button.secondary {
+		background: transparent;
+		border: 1px solid var(--border);
+		color: var(--text);
+	}
+
+	.button.secondary:hover {
+		border-color: var(--primary);
+		background: rgba(43, 126, 200, 0.1);
+		color: var(--text);
+	}
+
+	.button.secondary:hover {
+		border-color: var(--primary);
+		background: rgba(43, 126, 200, 0.1);
+	}
+
+	@media (max-width: 768px) {
+		.hero {
+			padding: 4rem 0 3rem;
+		}
+
+		.cta-group {
+			flex-direction: column;
+			align-items: center;
+		}
+
+		.button {
+			width: 100%;
+			max-width: 300px;
+		}
+	}
+</style>

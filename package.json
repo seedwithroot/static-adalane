@@ -1,0 +1,24 @@
+{
+  "name": "astro-site-manager",
+  "version": "1.0.0",
+  "description": "Multi-site Astro management system with Docker builds and DO Spaces deployment",
+  "type": "module",
+  "scripts": {
+    "new": "node manager/new.js",
+    "build": "node manager/build.js",
+    "build:all": "node manager/build.js --all",
+    "deploy": "node manager/deploy.js",
+    "list": "node manager/list.js",
+    "dev": "node manager/dev.js"
+  },
+  "keywords": ["astro", "docker", "multi-site"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1",
+    "dotenv": "^16.4.5",
+    "csv-parse": "^5.5.6"
+  }
+}

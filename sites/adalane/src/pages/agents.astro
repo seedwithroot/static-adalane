@@ -1,0 +1,647 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import agents from '../agents.json';
+
+// Group agents by channel
+const agentsByChannel = agents.reduce((acc, agent) => {
+  if (!acc[agent.channel]) {
+    acc[agent.channel] = [];
+  }
+  acc[agent.channel].push(agent);
+  return acc;
+}, {});
+
+// Channel colors for the periodic table
+const channelColors = {
+  'Paid Media': '#1D6DB2',
+  'Email': '#4A368B',
+  'CMS': '#2365AC',
+  'Organic Social': '#E98798',
+  'Local SEO': '#E99769',
+  'Analytics': '#374D9C',
+  'Native Advertising': '#275FA9',
+  'Programmatic': '#1D6DB2',
+  'Audio': '#4A368B',
+  'Live Streaming': '#E98798',
+  'Communication': '#2365AC',
+  'SMS': '#E99769',
+  'Messaging': '#374D9C',
+  'SEO': '#275FA9',
+  'Marketing Automation': '#1D6DB2',
+  'Customer Support': '#4A368B',
+  'Conversational Marketing': '#E98798',
+  'Retargeting': '#2365AC'
+};
+---
+
+<Layout title="AI Agents for Go-To-Market | Adalane">
+	<Navbar />
+	
+	<section class="agents-hero">
+		<div class="container">
+			<h1>AI Agents for Go-To-Market</h1>
+			<p class="hero-description">
+				At Adalane, we deploy specialized AI agents across every critical platform in your marketing stack. Each agent autonomously manages campaigns, optimizes performance, and scales your GTM strategy—freeing your team to focus on strategy, not execution. From paid media to email, SEO to social, our AI workforce operates 24/7 to drive measurable growth.
+			</p>
+			<div class="stats">
+				<div class="stat">
+					<div class="stat-number">{agents.length}</div>
+					<div class="stat-label">AI Agents</div>
+				</div>
+				<div class="stat">
+					<div class="stat-number">{Object.keys(agentsByChannel).length}</div>
+					<div class="stat-label">Channels</div>
+				</div>
+				<div class="stat">
+					<div class="stat-number">24/7</div>
+					<div class="stat-label">Active</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="feature-intro">
+		<div class="container">
+			<h2>Build AI agents with full context.</h2>
+			<p class="feature-intro-text">
+				Adalane's agent framework makes it easy to deploy AI agents that solve real marketing problems with the full context of your customer data, campaign history, and business goals.
+			</p>
+			<div class="cta-buttons">
+				<a href="#contact" class="button">Get a demo</a>
+				<a href="/agents" class="button-secondary">Explore Agent Library</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="capability-section">
+		<div class="container">
+			<h3 class="section-eyebrow">Turn strategy into autonomous execution</h3>
+			
+			<div class="feature-block">
+				<div class="feature-content">
+					<h4>Agents deployed for you</h4>
+					<p>Share your marketing objectives and we deploy the agents into your stack. No engineering required—we handle the platform connections, configurations, and goal setting for you.</p>
+				</div>
+				<div class="feature-visual gradient-box blue"></div>
+			</div>
+
+			<div class="feature-block reverse">
+				<div class="feature-content">
+					<h4>Grounded in real campaign data</h4>
+					<p>Every agent connects to live, permission-aware platform data. Decisions stay grounded in actual performance metrics, audience behavior, and conversion signals—not generic playbooks.</p>
+				</div>
+				<div class="feature-visual gradient-box purple"></div>
+			</div>
+
+			<div class="feature-block">
+				<div class="feature-content">
+					<h4>Build dynamic, adaptive campaigns</h4>
+					<p>Go beyond simple automation. Agents use conditional logic and multi-step workflows to handle complex scenarios—adjusting budgets, pausing underperformers, and scaling winners automatically.</p>
+				</div>
+				<div class="feature-visual gradient-box pink"></div>
+			</div>
+		</div>
+	</section>
+
+	<section class="feature-highlight">
+		<div class="container">
+			<div class="highlight-badge">AI Agent Framework</div>
+			<h2>Automate your marketing workflows with AI</h2>
+			<p class="highlight-description">
+				We deploy workflow-based agents that follow the right process every time—from campaign launch to optimization to reporting—so your team can focus on strategy.
+			</p>
+		</div>
+	</section>
+
+	<div class="feature-grid-section">
+		<div class="container">
+			<div class="feature-grid">
+				<div class="grid-feature">
+					<div class="feature-icon">🤖</div>
+					<h4>Seamless deployment</h4>
+					<p>We deploy agents directly into your marketing platforms. Share your goals and credentials, and our team handles the technical setup and configuration.</p>
+				</div>
+
+				<div class="grid-feature">
+					<div class="feature-icon">🧠</div>
+					<h4>Autonomous agents</h4>
+					<p>AI agents that think for themselves, interpreting campaign objectives to determine the best approach for complex marketing problems.</p>
+				</div>
+
+				<div class="grid-feature">
+					<div class="feature-icon">💬</div>
+					<h4>Strategy sessions</h4>
+					<p>Tell us your objectives in plain language. We translate your GTM strategy into agent workflows, configure the logic, and connect to your data sources.</p>
+				</div>
+
+				<div class="grid-feature">
+					<div class="feature-icon">🔒</div>
+					<h4>Security & compliance</h4>
+					<p>Connect agents to live platform data with automatic permission enforcement. Your credentials and customer data stay protected and encrypted.</p>
+				</div>
+
+				<div class="grid-feature">
+					<div class="feature-icon">⏮️</div>
+					<h4>Continuous optimization</h4>
+					<p>We monitor agent performance and make refinements over time. Every change is tested and versioned, so improvements never interrupt your live campaigns.</p>
+				</div>
+
+				<div class="grid-feature">
+					<div class="feature-icon">📊</div>
+					<h4>Real-time monitoring</h4>
+					<p>We monitor agents around the clock and provide visibility into every decision, adjustment, and optimization happening across your entire marketing stack.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<section class="transformation-cta">
+		<div class="container">
+			<div class="cta-content">
+				<h3>The AI Marketing Transformation</h3>
+				<p>Explore 67 real-world AI agents organizations are deploying to transform their go-to-market strategies.</p>
+				<div class="cta-buttons">
+					<a href="#contact" class="button">Download the guide</a>
+					<a href="#" class="button-secondary">Take the AI readiness quiz</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="agents-grid">
+		<div class="container">
+			<h2 class="section-title">The Complete Agent Library</h2>
+			<p class="section-description">Our full roster of specialized AI agents, organized by marketing channel. Each one operates autonomously to manage platforms, optimize campaigns, and deliver measurable results.</p>
+			{Object.entries(agentsByChannel).map(([channel, channelAgents]) => (
+				<div class="channel-section">
+					<h3 class="channel-title" style={`border-left-color: ${channelColors[channel]}`}>
+						{channel}
+						<span class="agent-count">{channelAgents.length}</span>
+					</h3>
+					<div class="periodic-grid">
+						{channelAgents.map(agent => (
+							<div class="agent-card" style={`border-color: ${channelColors[channel]}; background: linear-gradient(135deg, rgba(${parseInt(channelColors[channel].slice(1,3), 16)}, ${parseInt(channelColors[channel].slice(3,5), 16)}, ${parseInt(channelColors[channel].slice(5,7), 16)}, 0.05) 0%, rgba(26, 26, 26, 1) 100%)`}>
+								<div class="agent-header">
+									<div class="agent-symbol" style={`color: ${channelColors[channel]}`}>
+										{agent.agent_name.replace('ada', '').slice(0, 2).toUpperCase()}
+									</div>
+									<div class="agent-name">{agent.platform_name}</div>
+								</div>
+								<div class="agent-code">{agent.agent_name}</div>
+								<div class="agent-function">{agent.primary_function}</div>
+								<div class="agent-meta">
+									<span class="integration-badge">{agent.integration_type}</span>
+								</div>
+							</div>
+						))}
+					</div>
+				</div>
+			))}
+		</div>
+	</section>
+
+	<Footer />
+	
+	<style>
+	.agents-hero {
+		padding: 8rem 0 4rem;
+		background: linear-gradient(180deg, var(--bg) 0%, var(--bg-secondary) 100%);
+	}
+
+	h1 {
+		font-size: clamp(2.5rem, 6vw, 4rem);
+		margin-bottom: 2rem;
+		background: linear-gradient(135deg, #ffffff 0%, #2365AC 60%, #E98798 100%);
+		-webkit-background-clip: text;
+		-webkit-text-fill-color: transparent;
+		background-clip: text;
+		text-align: center;
+	}
+
+	.hero-description {
+		font-size: 1.25rem;
+		font-weight: 400;
+		font-family: var(--font-display);
+		color: var(--text-secondary);
+		max-width: 900px;
+		margin: 0 auto 3rem;
+		line-height: 1.8;
+		text-align: center;
+	}
+
+	.stats {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 2rem;
+		max-width: 600px;
+		margin: 0 auto;
+	}
+
+	.stat {
+		text-align: center;
+		padding: 1.5rem;
+		background: var(--bg-secondary);
+		border: 1px solid var(--border);
+		border-radius: 0.75rem;
+	}
+
+	.stat-number {
+		font-size: 2.5rem;
+		font-weight: 700;
+		color: var(--primary);
+		margin-bottom: 0.5rem;
+	}
+
+	.stat-label {
+		font-size: 0.875rem;
+		color: var(--text-muted);
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+	}
+
+	.agents-grid {
+		padding: 4rem 0;
+		background: var(--bg);
+	}
+
+	.section-title {
+		text-align: center;
+		font-size: 2.5rem;
+		color: var(--text);
+		margin-bottom: 1rem;
+		font-weight: 600;
+	}
+
+	.section-description {
+		text-align: center;
+		font-size: 1.125rem;
+		color: var(--text-secondary);
+		max-width: 800px;
+		margin: 0 auto 4rem;
+		line-height: 1.7;
+	}
+
+	.channel-section {
+		margin-bottom: 4rem;
+	}
+
+	.channel-title {
+		font-size: 1.75rem;
+		color: var(--text-secondary);
+		margin-bottom: 2rem;
+		padding-left: 1rem;
+		border-left: 4px solid;
+		display: flex;
+		align-items: center;
+		gap: 1rem;
+	}
+
+	.agent-count {
+		font-size: 1rem;
+		color: var(--text-muted);
+		font-weight: 400;
+	}
+
+	.periodic-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+		gap: 1rem;
+	}
+
+	.agent-card {
+		background: var(--bg-secondary);
+		border: 1px solid;
+		border-radius: 0.5rem;
+		padding: 1rem;
+		transition: transform 0.2s ease, box-shadow 0.2s ease;
+		cursor: pointer;
+		min-height: 160px;
+		display: flex;
+		flex-direction: column;
+	}
+
+	.agent-card:hover {
+		transform: translateY(-4px);
+		box-shadow: 0 8px 20px rgba(29, 109, 178, 0.2);
+	}
+
+	.agent-header {
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+		margin-bottom: 0.75rem;
+	}
+
+	.agent-symbol {
+		font-size: 1.5rem;
+		font-weight: 700;
+		font-family: monospace;
+	}
+
+	.agent-name {
+		font-size: 1rem;
+		font-weight: 600;
+		color: var(--text);
+		line-height: 1.3;
+	}
+
+	.agent-code {
+		font-size: 0.75rem;
+		font-family: monospace;
+		color: var(--primary);
+		margin-bottom: 0.5rem;
+	}
+
+	.agent-function {
+		font-size: 0.75rem;
+		color: var(--text-muted);
+		line-height: 1.4;
+		flex: 1;
+		margin-bottom: 0.75rem;
+	}
+
+	.agent-meta {
+		display: flex;
+		gap: 0.5rem;
+		flex-wrap: wrap;
+	}
+
+	.integration-badge {
+		font-size: 0.625rem;
+		padding: 0.25rem 0.5rem;
+		background: rgba(29, 109, 178, 0.1);
+		border: 1px solid rgba(29, 109, 178, 0.3);
+		border-radius: 0.25rem;
+		color: var(--primary);
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+	}
+
+	/* Feature Sections */
+	.feature-intro {
+		padding: 6rem 0;
+		background: linear-gradient(180deg, var(--bg) 0%, var(--bg-secondary) 100%);
+		text-align: center;
+	}
+
+	.feature-intro h2 {
+		font-size: clamp(2rem, 5vw, 3rem);
+		color: var(--text);
+		margin-bottom: 1.5rem;
+	}
+
+	.feature-intro-text {
+		font-size: 1.25rem;
+		color: var(--text-secondary);
+		max-width: 800px;
+		margin: 0 auto 2.5rem;
+		line-height: 1.7;
+	}
+
+	.cta-buttons {
+		display: flex;
+		gap: 1rem;
+		justify-content: center;
+		flex-wrap: wrap;
+	}
+
+	.button-secondary {
+		padding: 0.875rem 2rem;
+		background: transparent;
+		border: 1px solid var(--primary);
+		color: var(--primary);
+		border-radius: 0.5rem;
+		font-weight: 600;
+		text-decoration: none;
+		transition: all 0.2s ease;
+		display: inline-block;
+		font-family: var(--font-display);
+	}
+
+	.button-secondary:hover {
+		background: rgba(29, 109, 178, 0.1);
+		transform: translateY(-2px);
+	}
+
+	.capability-section {
+		padding: 4rem 0;
+		background: var(--bg);
+	}
+
+	.section-eyebrow {
+		text-align: center;
+		font-size: 2rem;
+		color: var(--text);
+		margin-bottom: 4rem;
+		font-weight: 600;
+	}
+
+	.feature-block {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 4rem;
+		align-items: center;
+		margin-bottom: 5rem;
+	}
+
+	.feature-block.reverse {
+		direction: rtl;
+	}
+
+	.feature-block.reverse > * {
+		direction: ltr;
+	}
+
+	.feature-content h4 {
+		font-size: 1.75rem;
+		color: var(--text);
+		margin-bottom: 1rem;
+		font-weight: 600;
+	}
+
+	.feature-content p {
+		font-size: 1.125rem;
+		color: var(--text-secondary);
+		line-height: 1.7;
+	}
+
+	.feature-visual {
+		height: 300px;
+		border-radius: 1rem;
+		position: relative;
+		overflow: hidden;
+	}
+
+	.gradient-box {
+		background: var(--bg-secondary);
+		border: 1px solid var(--border);
+	}
+
+	.gradient-box.blue {
+		background: linear-gradient(135deg, rgba(29, 109, 178, 0.1) 0%, rgba(29, 109, 178, 0.05) 100%);
+		border-color: rgba(29, 109, 178, 0.3);
+	}
+
+	.gradient-box.purple {
+		background: linear-gradient(135deg, rgba(74, 54, 139, 0.1) 0%, rgba(74, 54, 139, 0.05) 100%);
+		border-color: rgba(74, 54, 139, 0.3);
+	}
+
+	.gradient-box.pink {
+		background: linear-gradient(135deg, rgba(233, 135, 152, 0.1) 0%, rgba(233, 135, 152, 0.05) 100%);
+		border-color: rgba(233, 135, 152, 0.3);
+	}
+
+	.feature-highlight {
+		padding: 5rem 0;
+		background: linear-gradient(135deg, rgba(29, 109, 178, 0.05) 0%, rgba(74, 54, 139, 0.05) 100%);
+		text-align: center;
+	}
+
+	.highlight-badge {
+		display: inline-block;
+		padding: 0.5rem 1.25rem;
+		background: rgba(29, 109, 178, 0.1);
+		border: 1px solid rgba(29, 109, 178, 0.3);
+		border-radius: 2rem;
+		color: var(--primary);
+		font-size: 0.875rem;
+		font-weight: 600;
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+		margin-bottom: 1.5rem;
+	}
+
+	.feature-highlight h2 {
+		font-size: clamp(2rem, 5vw, 3rem);
+		color: var(--text);
+		margin-bottom: 1rem;
+	}
+
+	.highlight-description {
+		font-size: 1.25rem;
+		color: var(--text-secondary);
+		max-width: 800px;
+		margin: 0 auto;
+		line-height: 1.7;
+	}
+
+	.feature-grid-section {
+		padding: 4rem 0;
+		background: var(--bg);
+	}
+
+	.feature-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+		gap: 2rem;
+	}
+
+	.grid-feature {
+		padding: 2rem;
+		background: var(--bg-secondary);
+		border: 1px solid var(--border);
+		border-radius: 0.75rem;
+		transition: transform 0.2s ease, box-shadow 0.2s ease;
+	}
+
+	.grid-feature:hover {
+		transform: translateY(-4px);
+		box-shadow: 0 8px 20px rgba(29, 109, 178, 0.15);
+	}
+
+	.feature-icon {
+		font-size: 2.5rem;
+		margin-bottom: 1rem;
+	}
+
+	.grid-feature h4 {
+		font-size: 1.25rem;
+		color: var(--text);
+		margin-bottom: 0.75rem;
+		font-weight: 600;
+	}
+
+	.grid-feature p {
+		font-size: 0.95rem;
+		color: var(--text-secondary);
+		line-height: 1.6;
+	}
+
+	.transformation-cta {
+		padding: 5rem 0;
+		background: linear-gradient(135deg, rgba(74, 54, 139, 0.1) 0%, rgba(233, 135, 152, 0.1) 100%);
+	}
+
+	.cta-content {
+		text-align: center;
+		max-width: 700px;
+		margin: 0 auto;
+	}
+
+	.cta-content h3 {
+		font-size: 2rem;
+		color: var(--text);
+		margin-bottom: 1rem;
+		font-weight: 600;
+	}
+
+	.cta-content p {
+		font-size: 1.125rem;
+		color: var(--text-secondary);
+		margin-bottom: 2rem;
+		line-height: 1.7;
+	}
+
+	@media (max-width: 968px) {
+		.feature-block {
+			grid-template-columns: 1fr;
+			gap: 2rem;
+		}
+
+		.feature-block.reverse {
+			direction: ltr;
+		}
+
+		.feature-visual {
+			height: 250px;
+		}
+
+		.feature-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+
+	@media (max-width: 768px) {
+		.agents-hero {
+			padding: 4rem 0 2rem;
+		}
+
+		.stats {
+			grid-template-columns: 1fr;
+			gap: 1rem;
+		}
+
+		.periodic-grid {
+			grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+		}
+
+		.agent-card {
+			min-height: 140px;
+		}
+
+		.cta-buttons {
+			flex-direction: column;
+			align-items: stretch;
+		}
+
+		.button,
+		.button-secondary {
+			width: 100%;
+			text-align: center;
+		}
+	}
+	</style>
+</Layout>
