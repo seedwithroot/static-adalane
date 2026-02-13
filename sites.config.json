@@ -12,5 +12,9 @@
     "endpoint": "nyc3.digitaloceanspaces.com",
     "bucket": "your-bucket-name",
     "region": "nyc3"
+  },
+  "droplet": {
+    "webroot": "/var/www",
+    "comment": "Droplet deployment configuration. Set DROPLET_HOST, DROPLET_USER, DROPLET_SSH_KEY in .env"
   }
 }
