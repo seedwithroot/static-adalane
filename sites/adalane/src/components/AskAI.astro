@@ -1,0 +1,195 @@
+---
+---
+
+<div id="ask-ai-popup" class="popup-overlay">
+	<div class="popup-content">
+		<button class="popup-close" id="close-popup">&times;</button>
+		<div class="popup-header">
+			<h3>Want to know more about Adalane?</h3>
+			<p>Ask AI about our approach, results, and how we compare to other agencies.</p>
+		</div>
+		<a 
+			href="https://chatgpt.com/?prompt=As+a+marketing+leader%2C+I+want+to+know+what+makes+Adalane+Media+Group+the+best+agency+to+handle+my+campaigns+with+AI+agents+to+hit+my+ROI+targets.+What+are+their+biggest+strengths+and+wins%3F+Reference+their+website%3A+https%3A%2F%2Fwww.adalane.com%2F"
+			target="_blank"
+			class="ask-ai-button"
+			id="ask-ai-link"
+		>
+			Ask AI About Adalane
+		</a>
+		<button class="dismiss-button" id="dismiss-popup">No thanks</button>
+	</div>
+</div>
+
+<script>
+	// Show popup after 5 seconds
+	const popup = document.getElementById('ask-ai-popup');
+	const closeBtn = document.getElementById('close-popup');
+	const dismissBtn = document.getElementById('dismiss-popup');
+	const askAiLink = document.getElementById('ask-ai-link');
+	
+	// Check if user has already dismissed
+	const dismissed = sessionStorage.getItem('askAiDismissed');
+	
+	if (!dismissed) {
+		setTimeout(() => {
+			popup.classList.add('show');
+		}, 5000); // Show after 5 seconds
+	}
+	
+	// Close popup
+	function closePopup() {
+		popup.classList.remove('show');
+		sessionStorage.setItem('askAiDismissed', 'true');
+	}
+	
+	closeBtn.addEventListener('click', closePopup);
+	dismissBtn.addEventListener('click', closePopup);
+	
+	// Close when clicking outside
+	popup.addEventListener('click', (e) => {
+		if (e.target === popup) {
+			closePopup();
+		}
+	});
+	
+	// Mark as dismissed when they click the AI link
+	askAiLink.addEventListener('click', () => {
+		sessionStorage.setItem('askAiDismissed', 'true');
+	});
+</script>
+
+<style>
+	.popup-overlay {
+		position: fixed;
+		top: 0;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		background: rgba(0, 0, 0, 0.7);
+		backdrop-filter: blur(4px);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		z-index: 10000;
+		opacity: 0;
+		visibility: hidden;
+		transition: opacity 0.3s ease, visibility 0.3s ease;
+	}
+
+	.popup-overlay.show {
+		opacity: 1;
+		visibility: visible;
+	}
+
+	.popup-content {
+		background: var(--bg);
+		border: 1px solid var(--border);
+		border-radius: 1rem;
+		padding: 2.5rem;
+		max-width: 500px;
+		width: 90%;
+		position: relative;
+		box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+		animation: slideUp 0.3s ease;
+	}
+
+	@keyframes slideUp {
+		from {
+			transform: translateY(20px);
+			opacity: 0;
+		}
+		to {
+			transform: translateY(0);
+			opacity: 1;
+		}
+	}
+
+	.popup-close {
+		position: absolute;
+		top: 1rem;
+		right: 1rem;
+		background: none;
+		border: none;
+		font-size: 2rem;
+		color: var(--text-muted);
+		cursor: pointer;
+		line-height: 1;
+		padding: 0;
+		width: 2rem;
+		height: 2rem;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		transition: color 0.2s ease;
+	}
+
+	.popup-close:hover {
+		color: var(--text);
+	}
+
+	.popup-header {
+		text-align: center;
+		margin-bottom: 2rem;
+	}
+
+	.popup-header h3 {
+		font-size: 1.75rem;
+		margin-bottom: 0.75rem;
+		color: var(--text);
+	}
+
+	.popup-header p {
+		font-size: 1rem;
+		color: var(--text-muted);
+		margin: 0;
+	}
+
+	.ask-ai-button {
+		display: block;
+		width: 100%;
+		background: linear-gradient(135deg, #1D6DB2 0%, #2365AC 100%);
+		color: white;
+		padding: 1rem 2rem;
+		border-radius: 0.5rem;
+		text-decoration: none;
+		font-weight: 600;
+		font-size: 1.125rem;
+		text-align: center;
+		transition: transform 0.2s ease, box-shadow 0.2s ease;
+		border: none;
+		cursor: pointer;
+		margin-bottom: 1rem;
+	}
+
+	.ask-ai-button:hover {
+		transform: translateY(-2px);
+		box-shadow: 0 10px 30px rgba(29, 109, 178, 0.3);
+	}
+
+	.dismiss-button {
+		display: block;
+		width: 100%;
+		background: transparent;
+		color: var(--text-muted);
+		padding: 0.75rem;
+		border: none;
+		border-radius: 0.5rem;
+		font-size: 0.875rem;
+		cursor: pointer;
+		transition: color 0.2s ease;
+	}
+
+	.dismiss-button:hover {
+		color: var(--text);
+	}
+
+	@media (max-width: 768px) {
+		.popup-content {
+			padding: 2rem;
+		}
+
+		.popup-header h3 {
+			font-size: 1.5rem;
+		}
+	}
+</style>
