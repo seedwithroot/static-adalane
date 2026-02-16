@@ -1,25 +1,16 @@
 ---
-import content from '../content.json';
-const testimonials = content.testimonials;
 ---
 
 <section class="testimonials">
 	<div class="container">
 		<h2>⟩ What People Say</h2>
-		<div class="testimonials-grid">
-			{testimonials.map(testimonial => (
-				<div class="testimonial-card">
-					<p class="quote">"{testimonial.text}"</p>
-					<div class="author">
-						<strong>{testimonial.author}</strong>
-						<span class="handle">{testimonial.handle}</span>
-						<span class="role">{testimonial.role}</span>
-					</div>
-				</div>
-			))}
+		<div class="clutch-container">
+			<div class="clutch-widget" data-url="https://widget.clutch.co" data-widget-type="8" data-expandifr="true" data-height="auto" data-clutchcompany-id="1348284"></div>
 		</div>
 	</div>
 </section>
+
+<script type="text/javascript" src="https://widget.clutch.co/static/js/widget.js"></script>
 
 <style>
 	.testimonials {
@@ -43,48 +34,15 @@ const testimonials = content.testimonials;
 	.testimonial-card {
 		background: var(--bg);
 		border: 1px solid var(--border);
-		border-radius: 0.75rem;
-		padding: 1.5rem;
-		transition: transform 0.2s ease, border-color 0.2s ease;
-	}
-
-	.testimonial-card:hover {
-		transform: translateY(-2px);
-		border-color: var(--primary);
-		box-shadow: 0 4px 12px rgba(43, 126, 200, 0.15);
-	}
-
-	.quote {
-		color: var(--text);
-		margin-bottom: 1rem;
-		font-size: 0.95rem;
-		line-height: 1.6;
-	}
-
-	.author {
-		display: flex;
-		flex-direction: column;
-		gap: 0.25rem;
-	}
-
-	.author strong {
-		color: var(--text);
-		font-size: 0.9rem;
-	}
-
-	.handle {
-		color: var(--primary);
-		font-size: 0.85rem;
-	}
-
-	.role {
-		color: var(--text-muted);
-		font-size: 0.85rem;
+		clutch-container {
+		max-width: 1200px;
+		margin: 0 auto;
 	}
 
 	@media (max-width: 768px) {
-		.testimonials-grid {
-			grid-template-columns: 1fr;
+		.testimonials {
+			padding: 4rem 0;
 		}
-	}
-</style>
+		
+		h2 {
+			font-size: 2rem
