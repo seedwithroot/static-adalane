@@ -8,8 +8,8 @@ const { cta } = content;
 		<h2>{cta.headline}</h2>
 		<p>{cta.subtitle}</p>
 		<div class="cta-actions">
-			<button class="button primary">{cta.buttonText}</button>
-			<a href="#" class="link">{cta.linkText} →</a>
+			<button class="button primary" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/justin-765/15min'});return false;">Book a Demo</button>
+			<a href="/agents" class="link">{cta.linkText} →</a>
 		</div>
 	</div>
 </section>

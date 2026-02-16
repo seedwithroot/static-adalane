@@ -11,8 +11,8 @@ const { hero } = content;
 			{hero.subtitle}
 		</p>
 		<div class="cta-group">
-			<button class="button primary">{hero.ctaPrimary}</button>
-			<button class="button secondary">{hero.ctaSecondary}</button>
+			<button class="button primary" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/justin-765/15min'});return false;">Book a Demo</button>
+			<a href="/agents" class="button secondary">{hero.ctaSecondary}</a>
 		</div>
 	</div>
 </section>
