@@ -1,8 +1,8 @@
 {
   "hero": {
-    "badge": "HUMAN + AI: Better Together",
+    "badge": "EXPERT HUMANS + AI AGENTS",
     "headline": "YOUR MARKETING TEAM,\nNEVER SLEEPS.",
-    "subtitle": "AI agents handle the impossible—24/7 monitoring, instant optimizations, zero errors. You focus on strategy. We deliver scale.",
+    "subtitle": "AI agents handle 24/7 monitoring and execution. Adalane's expert team handles strategy and oversight. You get both scale and expertise.",
     "ctaPrimary": "See Your Agents",
     "ctaSecondary": "How It Works"
   },
@@ -33,34 +33,34 @@
       "icon": ""
     },
     {
-      "title": "You Stay in Control",
-      "description": "Agents recommend, you approve. Set spending limits, define thresholds, override any decision. Full audit trail of every action.",
+      "title": "Expert Human Oversight",
+      "description": "Adalane's marketing experts review agent recommendations, approve optimizations, and guide strategy. You get AI scale with human expertise.",
       "icon": ""
     }
   ],
   "testimonials": [
     {
-      "text": "My agents caught a $4k/day budget issue at midnight on a Saturday. Paid for themselves in one weekend.",
+      "text": "Adalane's team caught a $4k/day budget issue at midnight on Saturday. Fixed before I even saw my phone on Monday.",
       "author": "Marcus Thompson",
       "handle": "@marcust",
-      "role": "PPC Director, $12M ad spend"
+      "role": "CMO, SaaS Company"
     },
     {
-      "text": "We manage 40 local businesses now with the same team size. The agents handle the monitoring, we handle strategy.",
+      "text": "Finally have expert strategists watching our campaigns 24/7. The agents do the heavy lifting, Adalane's team does the thinking.",
       "author": "Jennifer Park",
       "handle": "@jpark",
-      "role": "Agency Owner"
+      "role": "VP Marketing"
     },
     {
-      "text": "No more panic Slack messages about traffic drops. Agents alert me with the diagnosis, not just the problem.",
+      "text": "Our previous agency sent reports. Adalane sends insights and executes optimizations. Night and day difference.",
       "author": "David Kim",
       "handle": "@davidkim",
       "role": "Head of Growth"
     }
   ],
   "cta": {
-    "headline": "Your Campaigns Deserve 24/7 Attention",
-    "subtitle": "Stop checking dashboards at midnight. Let your agents handle monitoring while you handle growth.",
+    "headline": "Get Expert Strategists + AI Agents Working for You",
+    "subtitle": "Stop managing campaigns. Start growing your business. Adalane delivers both the expertise and the scale.",
     "buttonText": "Talk to Our Team",
     "linkText": "See All 67 Agents"
   },
