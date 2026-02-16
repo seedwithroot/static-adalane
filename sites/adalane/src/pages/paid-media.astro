@@ -1,0 +1,417 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import CTABanner from '../components/CTABanner.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="AI-Powered Paid Media | Adalane">
+	<Navbar />
+	
+	<section class="paid-media-hero">
+		<div class="container">
+			<div class="hero-badge">Paid Media</div>
+			<h1>Scale profitable ad campaigns with AI-powered paid media</h1>
+			<p class="hero-subtitle">
+				Our AI agents autonomously manage your paid campaigns across Google Ads, Meta, LinkedIn, and more—optimizing bids, budgets, and creative in real-time to maximize ROAS.
+			</p>
+			<div class="hero-features">
+				<div class="hero-feature">
+					<p>24/7 bid and budget optimization</p>
+				</div>
+				<div class="hero-feature">
+					<p>Automated creative testing and rotation</p>
+				</div>
+				<div class="hero-feature">
+					<p>Real-time performance alerts and adjustments</p>
+				</div>
+			</div>
+			<div class="hero-cta">
+				<button class="button" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/justin-765/15min'});return false;">Book a Demo</button>
+			</div>
+		</div>
+	</section>
+
+	<section class="outputs-section">
+		<div class="container">
+			<h2>What you'll get</h2>
+			<p class="section-intro">Your engagement is customized to your business context, but our AI-powered paid media service typically includes:</p>
+			
+			<div class="output-blocks">
+				<div class="output-block">
+					<div class="output-content">
+						<h3>Automated campaign optimization</h3>
+						<p class="output-description">AI agents monitor campaign performance every hour, automatically adjusting bids, budgets, and targeting to maximize efficiency.</p>
+						<ul class="output-list">
+							<li>Hourly bid adjustments based on conversion probability</li>
+							<li>Budget reallocation to top-performing campaigns</li>
+							<li>Automated pause of underperforming ad sets</li>
+							<li>Dynamic audience expansion and refinement</li>
+						</ul>
+					</div>
+					<div class="output-visual gradient-box blue"></div>
+				</div>
+
+				<div class="output-block reverse">
+					<div class="output-content">
+						<h3>Creative performance testing</h3>
+						<p class="output-description">Systematic A/B testing of ad creative, copy, and CTAs with automated winner selection and budget shifting.</p>
+						<ul class="output-list">
+							<li>Multi-variant testing across headlines, images, and CTAs</li>
+							<li>Statistical significance analysis for reliable results</li>
+							<li>Automated winner promotion and loser elimination</li>
+							<li>Creative fatigue detection and refresh recommendations</li>
+						</ul>
+					</div>
+					<div class="output-visual gradient-box purple"></div>
+				</div>
+
+				<div class="output-block">
+					<div class="output-content">
+						<h3>Cross-platform coordination</h3>
+						<p class="output-description">Unified strategy across Google Ads, Meta, LinkedIn, and other platforms with automatic budget balancing based on performance.</p>
+						<ul class="output-list">
+							<li>Real-time CAC tracking across all platforms</li>
+							<li>Automated budget shifting to best-performing channels</li>
+							<li>Consistent messaging and targeting strategy</li>
+							<li>Unified reporting and attribution</li>
+						</ul>
+					</div>
+					<div class="output-visual gradient-box pink"></div>
+				</div>
+
+				<div class="output-block reverse">
+					<div class="output-content">
+						<h3>Performance forecasting</h3>
+						<p class="output-description">AI-powered predictions of campaign outcomes, required spend to hit targets, and ROI forecasting based on historical data.</p>
+						<ul class="output-list">
+							<li>Weekly and monthly spend projections</li>
+							<li>Predicted CAC and conversion volumes</li>
+							<li>Budget recommendations to hit pipeline goals</li>
+							<li>Seasonality and trend analysis</li>
+						</ul>
+					</div>
+					<div class="output-visual gradient-box orange"></div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="outcomes-section">
+		<div class="container">
+			<h2>Outcomes you can expect</h2>
+			<div class="outcomes-grid">
+				<div class="outcome-card">
+					<h4>Lower cost per acquisition</h4>
+					<p>AI optimization reduces wasted spend and improves conversion rates, lowering your blended CAC.</p>
+				</div>
+				<div class="outcome-card">
+					<h4>Higher return on ad spend</h4>
+					<p>Automated bid management and budget allocation maximize revenue from every dollar spent.</p>
+				</div>
+				<div class="outcome-card">
+					<h4>Increased pipeline velocity</h4>
+					<p>Scale winning campaigns faster with AI-powered optimization driving more qualified leads.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<CTABanner 
+		headline="Ready to scale your paid media?"
+		subtext="See how AI-powered campaign management can reduce CAC and accelerate pipeline growth."
+		variant="gradient"
+	/>
+
+	<section class="cta-section">
+		<div class="container">
+			<h2>Drive more pipeline with AI-powered paid media</h2>
+			<p>Let our AI agents optimize your campaigns 24/7 while you focus on strategy and creative.</p>
+			<button class="button" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/justin-765/15min'});return false;">Book a Demo</button>
+		</div>
+	</section>
+
+	<section class="other-capabilities">
+		<div class="container">
+			<h2>Other capabilities</h2>
+			<div class="capabilities-grid">
+				<a href="/seo" class="capability-card">
+					<h3>SEO</h3>
+					<p>Drive organic visibility with AI-powered SEO automation and content optimization.</p>
+				</a>
+				<a href="/analytics" class="capability-card">
+					<h3>Analytics & Reporting</h3>
+					<p>Get full-funnel clarity with real-time AI-powered analytics and attribution.</p>
+				</a>
+				<a href="/agents" class="capability-card">
+					<h3>AI Agents</h3>
+					<p>Explore 67 specialized AI agents managing every channel in your marketing stack.</p>
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<Footer />
+</Layout>
+
+<style>
+	.paid-media-hero {
+		padding: 6rem 0 4rem;
+		background: linear-gradient(180deg, var(--bg) 0%, var(--bg-secondary) 100%);
+	}
+
+	.hero-badge {
+		display: inline-block;
+		background: var(--bg-secondary);
+		border: 1px solid var(--border);
+		padding: 0.5rem 1rem;
+		border-radius: 2rem;
+		font-size: 0.875rem;
+		margin-bottom: 2rem;
+		color: var(--text-muted);
+	}
+
+	h1 {
+		font-size: clamp(2rem, 5vw, 3.5rem);
+		margin-bottom: 1.5rem;
+		line-height: 1.1;
+	}
+
+	.hero-subtitle {
+		font-size: 1.25rem;
+		color: var(--text-muted);
+		margin-bottom: 2rem;
+		max-width: 800px;
+	}
+
+	.hero-features {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+		gap: 1.5rem;
+		margin-bottom: 2rem;
+	}
+
+	.hero-feature {
+		background: var(--bg-secondary);
+		border: 1px solid var(--border);
+		padding: 1.5rem;
+		border-radius: 0.5rem;
+	}
+
+	.hero-feature p {
+		margin: 0;
+		color: var(--text);
+	}
+
+	.hero-cta {
+		margin-top: 2rem;
+	}
+
+	.outputs-section {
+		padding: 6rem 0;
+	}
+
+	.section-intro {
+		text-align: center;
+		font-size: 1.125rem;
+		color: var(--text-muted);
+		margin-bottom: 4rem;
+		max-width: 700px;
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+	.output-blocks {
+		display: flex;
+		flex-direction: column;
+		gap: 4rem;
+	}
+
+	.output-block {
+		display: grid;
+		grid-template-columns: 1.5fr 1fr;
+		gap: 3rem;
+		align-items: center;
+	}
+
+	.output-block.reverse {
+		grid-template-columns: 1fr 1.5fr;
+	}
+
+	.output-block.reverse .output-content {
+		order: 2;
+	}
+
+	.output-block.reverse .output-visual {
+		order: 1;
+	}
+
+	.output-content h3 {
+		font-size: 1.75rem;
+		margin-bottom: 1rem;
+		color: var(--text);
+	}
+
+	.output-description {
+		font-size: 1.125rem;
+		color: var(--text-muted);
+		margin-bottom: 1.5rem;
+	}
+
+	.output-list {
+		list-style: none;
+		padding: 0;
+	}
+
+	.output-list li {
+		padding: 0.75rem 0;
+		padding-left: 1.5rem;
+		position: relative;
+		color: var(--text-muted);
+	}
+
+	.output-list li::before {
+		content: "→";
+		position: absolute;
+		left: 0;
+		color: var(--primary);
+	}
+
+	.output-visual {
+		aspect-ratio: 4/3;
+		border-radius: 1rem;
+	}
+
+	.gradient-box {
+		background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg) 100%);
+		border: 1px solid var(--border);
+	}
+
+	.gradient-box.blue {
+		background: linear-gradient(135deg, rgba(29, 109, 178, 0.1) 0%, var(--bg) 100%);
+		border-color: rgba(29, 109, 178, 0.3);
+	}
+
+	.gradient-box.purple {
+		background: linear-gradient(135deg, rgba(74, 54, 139, 0.1) 0%, var(--bg) 100%);
+		border-color: rgba(74, 54, 139, 0.3);
+	}
+
+	.gradient-box.pink {
+		background: linear-gradient(135deg, rgba(233, 135, 152, 0.1) 0%, var(--bg) 100%);
+		border-color: rgba(233, 135, 152, 0.3);
+	}
+
+	.gradient-box.orange {
+		background: linear-gradient(135deg, rgba(233, 151, 105, 0.1) 0%, var(--bg) 100%);
+		border-color: rgba(233, 151, 105, 0.3);
+	}
+
+	.outcomes-section {
+		padding: 6rem 0;
+		background: var(--bg-secondary);
+	}
+
+	.outcomes-section h2 {
+		text-align: center;
+		font-size: 2.5rem;
+		margin-bottom: 3rem;
+	}
+
+	.outcomes-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+		gap: 2rem;
+	}
+
+	.outcome-card {
+		background: var(--bg);
+		border: 1px solid var(--border);
+		padding: 2rem;
+		border-radius: 0.5rem;
+	}
+
+	.outcome-card h4 {
+		font-size: 1.25rem;
+		margin-bottom: 0.75rem;
+		color: var(--text);
+	}
+
+	.outcome-card p {
+		color: var(--text-muted);
+		margin: 0;
+	}
+
+	.cta-section {
+		padding: 6rem 0;
+		text-align: center;
+	}
+
+	.cta-section h2 {
+		font-size: 2.5rem;
+		margin-bottom: 1rem;
+	}
+
+	.cta-section p {
+		font-size: 1.25rem;
+		color: var(--text-muted);
+		margin-bottom: 2rem;
+	}
+
+	.other-capabilities {
+		padding: 6rem 0;
+		background: var(--bg-secondary);
+	}
+
+	.other-capabilities h2 {
+		text-align: center;
+		font-size: 2.5rem;
+		margin-bottom: 3rem;
+	}
+
+	.capabilities-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+		gap: 2rem;
+	}
+
+	.capability-card {
+		display: block;
+		background: var(--bg);
+		border: 1px solid var(--border);
+		padding: 2rem;
+		border-radius: 0.5rem;
+		text-decoration: none;
+		transition: border-color 0.2s ease;
+	}
+
+	.capability-card:hover {
+		border-color: var(--primary);
+	}
+
+	.capability-card h3 {
+		font-size: 1.5rem;
+		margin-bottom: 0.75rem;
+		color: var(--text);
+	}
+
+	.capability-card p {
+		color: var(--text-muted);
+		margin: 0;
+	}
+
+	@media (max-width: 768px) {
+		.output-block,
+		.output-block.reverse {
+			grid-template-columns: 1fr;
+		}
+
+		.output-block.reverse .output-content {
+			order: 1;
+		}
+
+		.output-block.reverse .output-visual {
+			order: 2;
+		}
+	}
+</style>

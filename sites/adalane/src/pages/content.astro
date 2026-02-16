@@ -1,0 +1,417 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import CTABanner from '../components/CTABanner.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="AI-Powered Content Marketing | Adalane">
+	<Navbar />
+	
+	<section class="content-hero">
+		<div class="container">
+			<div class="hero-badge">Content Marketing</div>
+			<h1>Scale high-quality content with AI-powered marketing</h1>
+			<p class="hero-subtitle">
+				Our AI agents create, optimize, and distribute content across your entire marketing funnel—from blog posts to email campaigns to social media, all aligned with your brand voice and business goals.
+			</p>
+			<div class="hero-features">
+				<div class="hero-feature">
+					<p>AI-generated content that matches your brand voice</p>
+				</div>
+				<div class="hero-feature">
+					<p>Automated content optimization and distribution</p>
+				</div>
+				<div class="hero-feature">
+					<p>Performance tracking and continuous improvement</p>
+				</div>
+			</div>
+			<div class="hero-cta">
+				<button class="button" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/justin-765/15min'});return false;">Book a Demo</button>
+			</div>
+		</div>
+	</section>
+
+	<section class="outputs-section">
+		<div class="container">
+			<h2>What you'll get</h2>
+			<p class="section-intro">Your engagement is customized to your business context, but our AI-powered content service typically includes:</p>
+			
+			<div class="output-blocks">
+				<div class="output-block">
+					<div class="output-content">
+						<h3>Strategic content planning</h3>
+						<p class="output-description">AI agents analyze your audience, competitive landscape, and business goals to create data-driven content calendars.</p>
+						<ul class="output-list">
+							<li>Keyword and topic research based on search demand</li>
+							<li>Content gap analysis vs. competitors</li>
+							<li>Automated editorial calendar creation</li>
+							<li>Content briefs with SEO optimization guidelines</li>
+						</ul>
+					</div>
+					<div class="output-visual gradient-box blue"></div>
+				</div>
+
+				<div class="output-block reverse">
+					<div class="output-content">
+						<h3>High-quality content creation</h3>
+						<p class="output-description">AI-generated blog posts, landing pages, email campaigns, and social content—all trained on your brand voice and style.</p>
+						<ul class="output-list">
+							<li>Long-form blog posts optimized for SEO and conversion</li>
+							<li>Landing page copy that drives action</li>
+							<li>Email sequences for nurture and conversion</li>
+							<li>Social media posts across all platforms</li>
+						</ul>
+					</div>
+					<div class="output-visual gradient-box purple"></div>
+				</div>
+
+				<div class="output-block">
+					<div class="output-content">
+						<h3>Content optimization</h3>
+						<p class="output-description">Continuous analysis and improvement of existing content based on performance data and user behavior.</p>
+						<ul class="output-list">
+							<li>Automated A/B testing of headlines and CTAs</li>
+							<li>Content refresh recommendations based on ranking changes</li>
+							<li>Internal linking optimization for better SEO</li>
+							<li>Conversion rate optimization for key pages</li>
+						</ul>
+					</div>
+					<div class="output-visual gradient-box pink"></div>
+				</div>
+
+				<div class="output-block reverse">
+					<div class="output-content">
+						<h3>Multi-channel distribution</h3>
+						<p class="output-description">Automated content repurposing and distribution across email, social media, and other channels to maximize reach.</p>
+						<ul class="output-list">
+							<li>Blog post to email newsletter conversion</li>
+							<li>Long-form content to social media snippets</li>
+							<li>Automated posting schedules across channels</li>
+							<li>Performance tracking and engagement analytics</li>
+						</ul>
+					</div>
+					<div class="output-visual gradient-box orange"></div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="outcomes-section">
+		<div class="container">
+			<h2>Outcomes you can expect</h2>
+			<div class="outcomes-grid">
+				<div class="outcome-card">
+					<h4>Increased organic traffic</h4>
+					<p>SEO-optimized content drives more qualified visitors from search engines to your site.</p>
+				</div>
+				<div class="outcome-card">
+					<h4>Higher engagement rates</h4>
+					<p>Content aligned to audience interests and intent generates more clicks, shares, and conversions.</p>
+				</div>
+				<div class="outcome-card">
+					<h4>Faster content velocity</h4>
+					<p>AI automation enables 10x content production without sacrificing quality or brand consistency.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<CTABanner 
+		headline="Ready to scale your content marketing?"
+		subtext="See how AI-powered content creation can drive organic growth and engagement."
+		variant="gradient"
+	/>
+
+	<section class="cta-section">
+		<div class="container">
+			<h2>Drive growth with AI-powered content</h2>
+			<p>Let our AI agents handle content creation and optimization while you focus on strategy.</p>
+			<button class="button" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/justin-765/15min'});return false;">Book a Demo</button>
+		</div>
+	</section>
+
+	<section class="other-capabilities">
+		<div class="container">
+			<h2>Other capabilities</h2>
+			<div class="capabilities-grid">
+				<a href="/seo" class="capability-card">
+					<h3>SEO</h3>
+					<p>Drive organic visibility with AI-powered SEO automation and technical optimization.</p>
+				</a>
+				<a href="/paid-media" class="capability-card">
+					<h3>Paid Media</h3>
+					<p>Scale profitable campaigns with AI-powered bid and budget optimization.</p>
+				</a>
+				<a href="/agents" class="capability-card">
+					<h3>AI Agents</h3>
+					<p>Explore 67 specialized AI agents managing every channel in your marketing stack.</p>
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<Footer />
+</Layout>
+
+<style>
+	.content-hero {
+		padding: 6rem 0 4rem;
+		background: linear-gradient(180deg, var(--bg) 0%, var(--bg-secondary) 100%);
+	}
+
+	.hero-badge {
+		display: inline-block;
+		background: var(--bg-secondary);
+		border: 1px solid var(--border);
+		padding: 0.5rem 1rem;
+		border-radius: 2rem;
+		font-size: 0.875rem;
+		margin-bottom: 2rem;
+		color: var(--text-muted);
+	}
+
+	h1 {
+		font-size: clamp(2rem, 5vw, 3.5rem);
+		margin-bottom: 1.5rem;
+		line-height: 1.1;
+	}
+
+	.hero-subtitle {
+		font-size: 1.25rem;
+		color: var(--text-muted);
+		margin-bottom: 2rem;
+		max-width: 800px;
+	}
+
+	.hero-features {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+		gap: 1.5rem;
+		margin-bottom: 2rem;
+	}
+
+	.hero-feature {
+		background: var(--bg-secondary);
+		border: 1px solid var(--border);
+		padding: 1.5rem;
+		border-radius: 0.5rem;
+	}
+
+	.hero-feature p {
+		margin: 0;
+		color: var(--text);
+	}
+
+	.hero-cta {
+		margin-top: 2rem;
+	}
+
+	.outputs-section {
+		padding: 6rem 0;
+	}
+
+	.section-intro {
+		text-align: center;
+		font-size: 1.125rem;
+		color: var(--text-muted);
+		margin-bottom: 4rem;
+		max-width: 700px;
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+	.output-blocks {
+		display: flex;
+		flex-direction: column;
+		gap: 4rem;
+	}
+
+	.output-block {
+		display: grid;
+		grid-template-columns: 1.5fr 1fr;
+		gap: 3rem;
+		align-items: center;
+	}
+
+	.output-block.reverse {
+		grid-template-columns: 1fr 1.5fr;
+	}
+
+	.output-block.reverse .output-content {
+		order: 2;
+	}
+
+	.output-block.reverse .output-visual {
+		order: 1;
+	}
+
+	.output-content h3 {
+		font-size: 1.75rem;
+		margin-bottom: 1rem;
+		color: var(--text);
+	}
+
+	.output-description {
+		font-size: 1.125rem;
+		color: var(--text-muted);
+		margin-bottom: 1.5rem;
+	}
+
+	.output-list {
+		list-style: none;
+		padding: 0;
+	}
+
+	.output-list li {
+		padding: 0.75rem 0;
+		padding-left: 1.5rem;
+		position: relative;
+		color: var(--text-muted);
+	}
+
+	.output-list li::before {
+		content: "→";
+		position: absolute;
+		left: 0;
+		color: var(--primary);
+	}
+
+	.output-visual {
+		aspect-ratio: 4/3;
+		border-radius: 1rem;
+	}
+
+	.gradient-box {
+		background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg) 100%);
+		border: 1px solid var(--border);
+	}
+
+	.gradient-box.blue {
+		background: linear-gradient(135deg, rgba(29, 109, 178, 0.1) 0%, var(--bg) 100%);
+		border-color: rgba(29, 109, 178, 0.3);
+	}
+
+	.gradient-box.purple {
+		background: linear-gradient(135deg, rgba(74, 54, 139, 0.1) 0%, var(--bg) 100%);
+		border-color: rgba(74, 54, 139, 0.3);
+	}
+
+	.gradient-box.pink {
+		background: linear-gradient(135deg, rgba(233, 135, 152, 0.1) 0%, var(--bg) 100%);
+		border-color: rgba(233, 135, 152, 0.3);
+	}
+
+	.gradient-box.orange {
+		background: linear-gradient(135deg, rgba(233, 151, 105, 0.1) 0%, var(--bg) 100%);
+		border-color: rgba(233, 151, 105, 0.3);
+	}
+
+	.outcomes-section {
+		padding: 6rem 0;
+		background: var(--bg-secondary);
+	}
+
+	.outcomes-section h2 {
+		text-align: center;
+		font-size: 2.5rem;
+		margin-bottom: 3rem;
+	}
+
+	.outcomes-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+		gap: 2rem;
+	}
+
+	.outcome-card {
+		background: var(--bg);
+		border: 1px solid var(--border);
+		padding: 2rem;
+		border-radius: 0.5rem;
+	}
+
+	.outcome-card h4 {
+		font-size: 1.25rem;
+		margin-bottom: 0.75rem;
+		color: var(--text);
+	}
+
+	.outcome-card p {
+		color: var(--text-muted);
+		margin: 0;
+	}
+
+	.cta-section {
+		padding: 6rem 0;
+		text-align: center;
+	}
+
+	.cta-section h2 {
+		font-size: 2.5rem;
+		margin-bottom: 1rem;
+	}
+
+	.cta-section p {
+		font-size: 1.25rem;
+		color: var(--text-muted);
+		margin-bottom: 2rem;
+	}
+
+	.other-capabilities {
+		padding: 6rem 0;
+		background: var(--bg-secondary);
+	}
+
+	.other-capabilities h2 {
+		text-align: center;
+		font-size: 2.5rem;
+		margin-bottom: 3rem;
+	}
+
+	.capabilities-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+		gap: 2rem;
+	}
+
+	.capability-card {
+		display: block;
+		background: var(--bg);
+		border: 1px solid var(--border);
+		padding: 2rem;
+		border-radius: 0.5rem;
+		text-decoration: none;
+		transition: border-color 0.2s ease;
+	}
+
+	.capability-card:hover {
+		border-color: var(--primary);
+	}
+
+	.capability-card h3 {
+		font-size: 1.5rem;
+		margin-bottom: 0.75rem;
+		color: var(--text);
+	}
+
+	.capability-card p {
+		color: var(--text-muted);
+		margin: 0;
+	}
+
+	@media (max-width: 768px) {
+		.output-block,
+		.output-block.reverse {
+			grid-template-columns: 1fr;
+		}
+
+		.output-block.reverse .output-content {
+			order: 1;
+		}
+
+		.output-block.reverse .output-visual {
+			order: 2;
+		}
+	}
+</style>
