@@ -1,0 +1,339 @@
+---
+// Component for Human + AI collaboration section
+---
+
+<section class="human-ai">
+  <div class="container">
+    <div class="section-header">
+      <span class="badge">HUMAN IN THE LOOP</span>
+      <h2>The Perfect Partnership</h2>
+      <p class="lead">AI agents excel at the impossible. You excel at strategy. Together, you achieve what neither could alone.</p>
+    </div>
+
+    <div class="partnership-grid">
+      <!-- What Agents Handle -->
+      <div class="partnership-column agents">
+        <div class="column-header">
+          <span class="icon">🤖</span>
+          <h3>What Agents Handle</h3>
+          <p class="subtitle">The tasks humans can't scale</p>
+        </div>
+        
+        <div class="task-list">
+          <div class="task-item">
+            <span class="task-icon">⏰</span>
+            <div class="task-content">
+              <h4>24/7 Monitoring</h4>
+              <p>Check every campaign hourly. Never miss a budget spike or performance drop, even at 3am.</p>
+            </div>
+          </div>
+          
+          <div class="task-item">
+            <span class="task-icon">⚡</span>
+            <div class="task-content">
+              <h4>Instant Analysis</h4>
+              <p>Process thousands of data points in seconds. Correlate changes across channels instantly.</p>
+            </div>
+          </div>
+          
+          <div class="task-item">
+            <span class="task-icon">📊</span>
+            <div class="task-content">
+              <h4>Perfect Consistency</h4>
+              <p>Apply your optimization rules to 50 accounts identically. No fatigue, no shortcuts, no bias.</p>
+            </div>
+          </div>
+          
+          <div class="task-item">
+            <span class="task-icon">🔍</span>
+            <div class="task-content">
+              <h4>Exhaustive Reporting</h4>
+              <p>Generate detailed reports on schedule, every time. Pull data from every connected platform automatically.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- What You Handle -->
+      <div class="partnership-column humans">
+        <div class="column-header">
+          <span class="icon">👤</span>
+          <h3>What You Handle</h3>
+          <p class="subtitle">The decisions that need human judgment</p>
+        </div>
+        
+        <div class="task-list">
+          <div class="task-item">
+            <span class="task-icon">🎯</span>
+            <div class="task-content">
+              <h4>Strategic Direction</h4>
+              <p>Set campaign goals, define target audiences, choose positioning. The big-picture decisions stay yours.</p>
+            </div>
+          </div>
+          
+          <div class="task-item">
+            <span class="task-icon">✅</span>
+            <div class="task-content">
+              <h4>Final Approvals</h4>
+              <p>Review agent recommendations. Approve budget changes, creative updates, and high-impact optimizations.</p>
+            </div>
+          </div>
+          
+          <div class="task-item">
+            <span class="task-icon">🎨</span>
+            <div class="task-content">
+              <h4>Creative & Messaging</h4>
+              <p>Define brand voice, approve ad copy variations, guide content strategy. Creativity remains human.</p>
+            </div>
+          </div>
+          
+          <div class="task-item">
+            <span class="task-icon">🧠</span>
+            <div class="task-content">
+              <h4>Context & Nuance</h4>
+              <p>Override agent suggestions when you know something they don't. Your business knowledge guides the system.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Results -->
+    <div class="partnership-results">
+      <h3>The Result? Better Outcomes Than Either Could Achieve Alone</h3>
+      <div class="results-grid">
+        <div class="result-card">
+          <div class="result-number">3.2x</div>
+          <div class="result-label">More accounts managed per team member</div>
+        </div>
+        <div class="result-card">
+          <div class="result-number">87%</div>
+          <div class="result-label">Reduction in wasted ad spend</div>
+        </div>
+        <div class="result-card">
+          <div class="result-number">4.5hrs</div>
+          <div class="result-label">Saved daily on reporting and monitoring</div>
+        </div>
+        <div class="result-card">
+          <div class="result-number">100%</div>
+          <div class="result-label">Of critical issues caught in real-time</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .human-ai {
+    padding: 8rem 0;
+    background: linear-gradient(180deg, #030303 0%, #0a0a0a 100%);
+    position: relative;
+  }
+
+  .section-header {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 5rem;
+  }
+
+  .badge {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: rgba(29, 109, 178, 0.1);
+    border: 1px solid rgba(29, 109, 178, 0.3);
+    border-radius: 2rem;
+    color: #1D6DB2;
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+  }
+
+  .section-header h2 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, #ffffff 0%, #2365AC 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .lead {
+    font-size: 1.25rem;
+    line-height: 1.6;
+    color: #D2D2D2;
+  }
+
+  .partnership-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 5rem;
+  }
+
+  @media (max-width: 968px) {
+    .partnership-grid {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+  }
+
+  .partnership-column {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 1rem;
+    padding: 2.5rem;
+  }
+
+  .partnership-column.agents {
+    border-color: rgba(29, 109, 178, 0.2);
+  }
+
+  .partnership-column.humans {
+    border-color: rgba(233, 135, 152, 0.2);
+  }
+
+  .column-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  .column-header .icon {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  .column-header h3 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+
+  .column-header .subtitle {
+    color: #D2D2D2;
+    font-size: 0.95rem;
+  }
+
+  .task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .task-item {
+    display: flex;
+    gap: 1rem;
+    align-items: start;
+  }
+
+  .task-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+    margin-top: 0.25rem;
+  }
+
+  .task-content h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #ffffff;
+  }
+
+  .task-content p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #D2D2D2;
+  }
+
+  .partnership-results {
+    text-align: center;
+    padding: 3rem;
+    background: rgba(29, 109, 178, 0.05);
+    border: 1px solid rgba(29, 109, 178, 0.2);
+    border-radius: 1rem;
+  }
+
+  .partnership-results h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 2.5rem;
+    background: linear-gradient(135deg, #ffffff 0%, #1D6DB2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .results-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+  }
+
+  @media (max-width: 968px) {
+    .results-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 640px) {
+    .results-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .result-card {
+    padding: 1.5rem;
+  }
+
+  .result-number {
+    font-size: 3rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #1D6DB2 0%, #E98798 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.5rem;
+  }
+
+  .result-label {
+    font-size: 0.95rem;
+    color: #D2D2D2;
+    line-height: 1.4;
+  }
+
+  @media (max-width: 768px) {
+    .human-ai {
+      padding: 4rem 0;
+    }
+
+    .section-header {
+      margin-bottom: 3rem;
+    }
+
+    .section-header h2 {
+      font-size: 2.5rem;
+    }
+
+    .partnership-column {
+      padding: 1.5rem;
+    }
+
+    .partnership-results {
+      padding: 2rem 1.5rem;
+    }
+
+    .partnership-results h3 {
+      font-size: 1.5rem;
+    }
+
+    .result-number {
+      font-size: 2.5rem;
+    }
+  }
+</style>

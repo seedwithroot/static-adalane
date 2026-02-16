@@ -1,68 +1,68 @@
 {
   "hero": {
-    "badge": "NEW: Something exciting coming soon",
-    "headline": "BUILD BETTER.\nSHIP FASTER.",
-    "subtitle": "Modern tools and services for developers who want to focus on what matters.",
-    "ctaPrimary": "Get Started",
-    "ctaSecondary": "Learn More"
+    "badge": "HUMAN + AI: Better Together",
+    "headline": "YOUR MARKETING TEAM,\nNEVER SLEEPS.",
+    "subtitle": "AI agents handle the impossible—24/7 monitoring, instant optimizations, zero errors. You focus on strategy. We deliver scale.",
+    "ctaPrimary": "See Your Agents",
+    "ctaSecondary": "How It Works"
   },
   "services": [
     {
-      "title": "Web Development",
-      "description": "Custom websites and web applications built to scale.",
-      "icon": "🌐"
+      "title": "Always Watching",
+      "description": "Agents monitor your campaigns every hour. Catch budget waste at 2am. Detect ranking drops before your competition notices.",
+      "icon": "👁️"
     },
     {
-      "title": "Brand Strategy",
-      "description": "Complete brand identity and positioning services.",
+      "title": "Instant Response",
+      "description": "Minutes, not hours. When ROAS drops or traffic spikes, your agents investigate and alert you with specific recommendations.",
+      "icon": "⚡"
+    },
+    {
+      "title": "Impossible Scale",
+      "description": "Manage 50 campaigns with the effort of 5. Each account gets dedicated AI monitoring without hiring more team members.",
+      "icon": "📈"
+    },
+    {
+      "title": "Zero Human Error",
+      "description": "No missed reports. No forgotten follow-ups. Consistent execution of your optimization rules across every campaign, every time.",
+      "icon": "✓"
+    },
+    {
+      "title": "Data You Can Trust",
+      "description": "Direct API integration to Google Ads, Meta, LinkedIn, Search Console. No screen scraping. No manual exports. Always current.",
+      "icon": "🔗"
+    },
+    {
+      "title": "You Stay in Control",
+      "description": "Agents recommend, you approve. Set spending limits, define thresholds, override any decision. Full audit trail of every action.",
       "icon": "🎯"
-    },
-    {
-      "title": "Digital Marketing",
-      "description": "Data-driven campaigns that deliver results.",
-      "icon": "📊"
-    },
-    {
-      "title": "Content Creation",
-      "description": "Engaging content that resonates with your audience.",
-      "icon": "✍️"
-    },
-    {
-      "title": "SEO Optimization",
-      "description": "Get found by the right people at the right time.",
-      "icon": "🔍"
-    },
-    {
-      "title": "Consulting",
-      "description": "Strategic guidance to grow your business.",
-      "icon": "💡"
     }
   ],
   "testimonials": [
     {
-      "text": "This completely changed how we work. Shipping features 10x faster now.",
-      "author": "Sarah Chen",
-      "handle": "@sarahchen",
-      "role": "CTO at TechCorp"
+      "text": "My agents caught a $4k/day budget issue at midnight on a Saturday. Paid for themselves in one weekend.",
+      "author": "Marcus Thompson",
+      "handle": "@marcust",
+      "role": "PPC Director, $12M ad spend"
     },
     {
-      "text": "Finally, a tool that just works. No complicated setup, no bloat.",
-      "author": "Mike Johnson",
-      "handle": "@mikej",
-      "role": "Lead Developer"
+      "text": "We manage 40 local businesses now with the same team size. The agents handle the monitoring, we handle strategy.",
+      "author": "Jennifer Park",
+      "handle": "@jpark",
+      "role": "Agency Owner"
     },
     {
-      "text": "Best investment we made this year. The ROI was immediate.",
-      "author": "Alex Rivera",
-      "handle": "@alexr",
-      "role": "Product Manager"
+      "text": "No more panic Slack messages about traffic drops. Agents alert me with the diagnosis, not just the problem.",
+      "author": "David Kim",
+      "handle": "@davidkim",
+      "role": "Head of Growth"
     }
   ],
   "cta": {
-    "headline": "Ready to Get Started?",
-    "subtitle": "Join thousands of developers already building better products.",
-    "buttonText": "Start Free Trial",
-    "linkText": "View Documentation"
+    "headline": "Your Campaigns Deserve 24/7 Attention",
+    "subtitle": "Stop checking dashboards at midnight. Let your agents handle monitoring while you handle growth.",
+    "buttonText": "Talk to Our Team",
+    "linkText": "See All 67 Agents"
   },
   "footer": {
     "tagline": "Building the future, one line at a time.",
