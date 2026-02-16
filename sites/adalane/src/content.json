@@ -10,32 +10,32 @@
     {
       "title": "Always Watching",
       "description": "Agents monitor your campaigns every hour. Catch budget waste at 2am. Detect ranking drops before your competition notices.",
-      "icon": "👁️"
+      "icon": ""
     },
     {
       "title": "Instant Response",
       "description": "Minutes, not hours. When ROAS drops or traffic spikes, your agents investigate and alert you with specific recommendations.",
-      "icon": "⚡"
+      "icon": ""
     },
     {
       "title": "Impossible Scale",
       "description": "Manage 50 campaigns with the effort of 5. Each account gets dedicated AI monitoring without hiring more team members.",
-      "icon": "📈"
+      "icon": ""
     },
     {
       "title": "Zero Human Error",
       "description": "No missed reports. No forgotten follow-ups. Consistent execution of your optimization rules across every campaign, every time.",
-      "icon": "✓"
+      "icon": ""
     },
     {
       "title": "Data You Can Trust",
       "description": "Direct API integration to Google Ads, Meta, LinkedIn, Search Console. No screen scraping. No manual exports. Always current.",
-      "icon": "🔗"
+      "icon": ""
     },
     {
       "title": "You Stay in Control",
       "description": "Agents recommend, you approve. Set spending limits, define thresholds, override any decision. Full audit trail of every action.",
-      "icon": "🎯"
+      "icon": ""
     }
   ],
   "testimonials": [
