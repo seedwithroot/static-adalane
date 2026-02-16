@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
+import CTABanner from '../components/CTABanner.astro';
 import Footer from '../components/Footer.astro';
 import agents from '../agents.json';
 
@@ -156,6 +157,12 @@ const channelColors = {
 			</div>
 		</div>
 	</div>
+
+	<CTABanner 
+		headline="Want to see which agents fit your business?"
+		subtext="Book a demo and we'll walk through our agent library to identify the perfect mix for your marketing stack."
+		variant="dark"
+	/>
 
 	<section class="transformation-cta">
 		<div class="container">
